@@ -5,7 +5,7 @@
 
 <h3><code>sayanos-06@github ~ $ ./contributions.sh</code></h3>
 
-<img src="./assets/contrib-heatmap-4ebe41818a20f533.svg" width="860" alt="Sayantan's GitHub contribution graph — auto-refreshed daily" />
+<img src="./assets/contrib-heatmap-ce403e35cf177e70.svg" width="860" alt="Sayantan's GitHub contribution graph — auto-refreshed daily" />
 
 <br>
 <br>
@@ -20,7 +20,7 @@
 <table>
 <tr>
 <td valign="top"><img src="./assets/avi-ascii-ae96e7a74521bd4e.svg" width="420" alt="Knight avatar — ASCII art" /></td>
-<td valign="top"><img src="./assets/stats-c2fc30e26254ab96.svg" width="420" alt="Sayantan's GitHub streak and contribution stats — auto-refreshed daily" /></td>
+<td valign="top"><img src="./assets/stats-336f0f5832d47aaf.svg" width="420" alt="Sayantan's GitHub streak and contribution stats — auto-refreshed daily" /></td>
 </tr>
 </table>
 
